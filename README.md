@@ -38,7 +38,7 @@ A fully adaptive, desktop-based Learning Management System designed to bridge th
    .\run.bat
    ```
 
-## 👨‍💻 Authors
+## 👨‍💻 Meet The Team
    * OMKAR SURESH NAIK
    * NIKHIL SRIDHARA
    * NAVTEJ CHAKRAVARTY
