@@ -38,9 +38,11 @@ A fully adaptive, desktop-based Learning Management System designed to bridge th
    .\run.bat
    ```
 
-## 📸 Previews
-
-*(Recommendation: Drag and drop screenshots of your Teacher Analytics, Student Dashboard, and Adaptive Quiz interfaces here!)*
+## 👨‍💻 Authors
+   * OMKAR SURESH NAIK
+   * NIKHIL SRIDHARA
+   * NAVTEJ CHAKRAVARTY
+   * MANUSMITA MISHRA
 
 ## 🤝 Contributing
 Contributions, issues, and feature requests are always welcome! 
