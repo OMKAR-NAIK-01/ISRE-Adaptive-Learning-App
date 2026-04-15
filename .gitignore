@@ -1,0 +1,15 @@
+# Compiled Java class files and output directories
+out/
+*.class
+
+# SQLite Database (contains live data and passwords, never commit this!)
+isre.db
+
+# IDE/Editor specific files
+.idea/
+*.iml
+.vscode/
+
+# OS specific hidden files
+.DS_Store
+Thumbs.db
